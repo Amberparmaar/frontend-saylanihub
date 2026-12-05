@@ -1,7 +1,7 @@
 import { io } from 'socket.io-client';
 import { getAccessToken } from './api.js';
 
-const SOCKET_URL = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '') || undefined;
+const SOCKET_URL = (import.meta.env.VITE_SOCKET_URL || '').replace(/\/$/, '') || undefined;
 
 let socketInstance = null;
 
